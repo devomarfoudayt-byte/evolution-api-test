@@ -1,1 +1,1 @@
-FROM docker.io/evolutionapi/evolution-api:v2.1.1
+FROM ghcr.io/evolution-api/evolution-api:latest
